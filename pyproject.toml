@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tidyfiles-cli"
+version = "0.1.0"
+description = "A CLI tool to organize messy folders, detect duplicates via hashing, and undo changes safely."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.1.0",
+]
+
+[project.scripts]
+tidyfiles = "tidyfiles.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tidyfiles*"]
