@@ -1,7 +1,6 @@
-# TidyFiles-CLI
 # TidyFiles CLI
 
-A lightweight, installable Python CLI that organizes messy `Downloads` (or any target folder) by file type and date, detects exact duplicates via **SHA-256 hashing**, never overwrites existing files, and keeps an **undo log** so every run is safely reversible.
+A lightweigh t, installable Python CLI that organizes messy `Downloads` (or any target folder) by file type and date, detects exact duplicates via **SHA-256 hashing**, never overwrites existing files, and keeps an **undo log** so every run is safely reversible.
 
 ## Features
 - **Smart Categorization:** Automatically groups files into `Screenshots`, `Images`, `Documents`, `Spreadsheets`, `Code`, `Archives`, `Videos`, and more.
